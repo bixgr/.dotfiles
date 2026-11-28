@@ -61,10 +61,7 @@
                                     }
                                 },
                                 "to": [
-                                    {
-                                        "hold_down_milliseconds": 250,
-                                        "key_code": "caps_lock"
-                                    }
+                                    { "key_code": "caps_lock" }
                                 ],
                                 "type": "basic"
                             }

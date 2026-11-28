@@ -50,3 +50,9 @@ o - page dOwn
 
 tab - ctrl + tab
 § - ctrl + shift + tab
+enter - caps lock toggle (instant)
+
+launchagents
+	com.bix.capslockdelay kills macOS's built-in caps lock delay (hidutil CapsLockDelayOverride=0, resets on reboot so it runs at login)
+	copied not symlinked since launchd can be picky about symlinks. install:
+	cp launchagents/*.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.bix.capslockdelay.plist
